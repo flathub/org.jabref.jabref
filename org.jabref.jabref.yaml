@@ -27,13 +27,14 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/JabRef/jabref/releases/download/v5.15/JabRef-5.15-portable_linux.tar.gz
-        sha256: ae2a365bcac73f73e8fbffc0363e125c5ff6453ad89b90ac5891445ceb37e9bb
+        url: https://github.com/JabRef/jabref/releases/download/v6.0/JabRef-portable_linux.tar.gz
+        sha256: 755cdff39a3ae058521113833341030e1cb5d60839834bef491306af996457eb
+        dest-filename: JabRef-6.0-portable_linux.tar.gz
         x-checker-data:
           type: json
           url: https://api.github.com/repos/jabref/jabref/releases/latest
           version-query: .tag_name | sub("^v";"")
-          url-query: .assets[] | select(.name=="JabRef-" + $version + "-portable_linux.tar.gz")
+          url-query: .assets[] | select(.name=="JabRef-portable_linux.tar.gz")
             | .browser_download_url
       - type: file
         path: org.jabref.jabref.desktop
