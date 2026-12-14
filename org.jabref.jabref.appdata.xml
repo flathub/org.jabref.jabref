@@ -19,7 +19,18 @@
   </description>
   
   <releases>
-	<release version="6.0-beta.2" date="2026-11-24" type="development"/>
+	<release version="6.0-beta.2" date="2026-11-24" type="development">
+      <description>
+        <ul>
+          <li>Import citations from LibreOffice documents into the current library.</li>
+          <li>Extract ISBNs from bibliographic pages in PDF books.</li>
+          <li>Search BibSonomy and send the current library to CiteDrive.</li>
+          <li>Render Markdown tables in AI chats and summaries, and search AI conversations.</li>
+          <li>Choose from additional OCR engines and open PDFs at selected annotations.</li>
+          <li>Improve citation handling, duplicate detection, PDF imports, and linked-file handling.</li>
+        </ul>
+      </description>
+    </release>
 	<release version="6.0-beta.1" date="2026-09-21" type="development">
 		<description/>
 	</release>
