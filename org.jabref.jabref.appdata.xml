@@ -19,7 +19,18 @@
   </description>
   
   <releases>
-    <release version="6.0" date="2026-12-14"/>
+    <release version="6.0" date="2026-12-14">
+      <description>
+        <ul>
+          <li>Show the total number of entries in each library tab.</li>
+          <li>Choose which conversions to apply when opening older libraries and remember those choices.</li>
+          <li>Improve LaTeX integrity checks and sort citations by publication date, newest first.</li>
+          <li>Fix citation previews and bibliography formatting, including LibreOffice integration.</li>
+          <li>Improve RIS and MODS imports, dropped PDF imports, and PDF file links.</li>
+          <li>Fix entry table columns, citation key patterns, and slow Git merges in large libraries.</li>
+        </ul>
+      </description>
+    </release>
   	<release version="5.15" date="2024-07-10">
  	 	 	<description></description>
   	</release>
