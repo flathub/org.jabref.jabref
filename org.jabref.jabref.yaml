@@ -37,6 +37,18 @@ modules:
           url-query: .assets[] | select(.name=="JabRef-portable_linux.tar.gz")
             | .browser_download_url
       - type: file
+        only-arches:
+          - aarch64
+        url: https://github.com/JabRef/jabref/releases/download/v6.0/JabRef-portable_linux_arm64.tar.gz
+        sha256: cc4a15c85988cf6b27086e0bbae41679a48cae31c480f02a3277ecf4b94cd0b7
+        dest-filename: JabRef-6.0-portable_linux.tar.gz
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/jabref/jabref/releases/latest
+          version-query: .tag_name | sub("^v";"")
+          url-query: .assets[] | select(.name=="JabRef-portable_linux_arm64.tar.gz")
+            | .browser_download_url
+      - type: file
         path: org.jabref.jabref.desktop
       - type: file
         path: org.jabref.jabref.appdata.xml
