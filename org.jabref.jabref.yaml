@@ -5,8 +5,9 @@ sdk: org.freedesktop.Sdk
 command: JabRef
 finish-args:
   - --share=ipc
-  - --socket=wayland
-  - --socket=fallback-x11
+  - --socket=x11
+  #- --socket=wayland                        # Add once JavaFX supports Wayland
+  #- --socket=fallback-x11                   # Add once JavaFX supports Wayland
   - --share=network
   - --filesystem=home
   - --device=dri
